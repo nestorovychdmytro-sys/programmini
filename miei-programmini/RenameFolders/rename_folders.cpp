@@ -7,7 +7,7 @@ namespace fs = std::filesystem;
 
 int main() {
     std::string path;
-    std::cout << "Inserisci il path della cartella da elaborare: ";
+    std::cout << "Inserisci il path della cartella da rinominare: ";
     std::getline(std::cin, path);
 
     if (!fs::exists(path) || !fs::is_directory(path)) {
@@ -64,5 +64,6 @@ int main() {
     }
 
     std::cout << "Operazione completata.\n";
+    
     return 0;
 }

@@ -133,7 +133,7 @@ bool spostaContenuti(const fs::path& src, const fs::path& dest) {
 int main() {
     std::cout << "=== BLZ Cursor Organizer v2 ===" << std::endl << std::endl;
     
-    fs::path downloads = "C:\\Users\\OOO\\Downloads";
+    fs::path downloads = "C:\\Users\\Admin\\Downloads";
     std::vector<fs::path> filesBLZ;
     
     // Cerca file BLZ.zip e Cursors.zip
